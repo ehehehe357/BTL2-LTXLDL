@@ -1,0 +1,3 @@
+﻿model,evaluated_samples,sentiment_accuracy,sentiment_macro_precision,sentiment_macro_recall,sentiment_macro_f1,sentiment_weighted_f1,aspects_macro_precision,aspects_macro_recall,aspects_macro_f1,aspects_micro_precision,aspects_micro_recall,aspects_micro_f1,aspects_exact_match,language_accuracy,language_macro_f1
+Baseline (Heuristic NLP),100,0.95,0.7393,0.7842,0.7595,0.9521,0.8723,0.8369,0.8498,0.9712,0.9077,0.9384,0.75,1.0,1.0
+Gemini LLM (gemini-3.1-flash-lite),100,0.94,0.7272,0.9684,0.7962,0.9503,0.9159,0.9395,0.918,0.9134,0.9731,0.9423,0.71,1.0,1.0

@@ -1,0 +1,15 @@
+﻿model,aspect,precision,recall,f1,support,tp,fp,fn
+Baseline (Heuristic NLP),vị trí,0.9625,1.0,0.9809,77,77,3,0
+Baseline (Heuristic NLP),sạch sẽ,0.9767,1.0,0.9882,42,42,1,0
+Baseline (Heuristic NLP),chủ nhà,1.0,0.806,0.8926,67,54,0,13
+Baseline (Heuristic NLP),giá trị,0.5,0.6667,0.5714,3,2,2,1
+Baseline (Heuristic NLP),tiện nghi,1.0,0.8727,0.932,55,48,0,7
+Baseline (Heuristic NLP),độ ồn,1.0,0.8462,0.9167,13,11,0,2
+Baseline (Heuristic NLP),an toàn,0.6667,0.6667,0.6667,3,2,1,1
+Gemini LLM (gemini-3.1-flash-lite),vị trí,1.0,0.961,0.9801,77,74,0,3
+Gemini LLM (gemini-3.1-flash-lite),sạch sẽ,0.9545,1.0,0.9767,42,42,2,0
+Gemini LLM (gemini-3.1-flash-lite),chủ nhà,0.9706,0.9851,0.9778,67,66,2,1
+Gemini LLM (gemini-3.1-flash-lite),giá trị,0.75,1.0,0.8571,3,3,1,0
+Gemini LLM (gemini-3.1-flash-lite),tiện nghi,0.7361,0.9636,0.8346,55,53,19,2
+Gemini LLM (gemini-3.1-flash-lite),độ ồn,1.0,1.0,1.0,13,13,0,0
+Gemini LLM (gemini-3.1-flash-lite),an toàn,1.0,0.6667,0.8,3,2,0,1
